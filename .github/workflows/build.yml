@@ -1,0 +1,46 @@
+name: Kanal bauen
+
+on:
+  schedule:
+    # alle 3 Stunden (UTC). Serienfolgen werden einmal am Tag ab 4 Uhr Berliner Zeit freigegeben,
+    # neue Casefile-Folgen kommen beim nächsten Lauf dazu.
+    - cron: "7 */3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["config.json", "build.mjs"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: kanal
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Feed bauen
+        run: node build.mjs
+      - name: Stand speichern
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state.json
+          git diff --cached --quiet || (git commit -m "Neue Folgen freigegeben" && git push)
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+      - id: deploy
+        uses: actions/deploy-pages@v4

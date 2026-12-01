@@ -1,0 +1,26 @@
+{
+  "title": "Jan-Kanal · True Crime",
+  "description": "Jans eigener Podcast-Kanal: die besten True-Crime-Serien in Hörreihenfolge, jeden Morgen die nächsten Folgen. Trailer und Werbung für andere Podcasts sind herausgefiltert.",
+  "siteUrl": "https://charmeundmelone-lab.github.io/jan-kanal/",
+  "perDay": 2,
+  "releaseFromHour": 4,
+  "timeZone": "Europe/Berlin",
+  "sources": {
+    "bearbrook": { "name": "Bear Brook", "url": "https://feeds.megaphone.fm/TPG7540613670" },
+    "serial": { "name": "Serial", "url": "https://feeds.simplecast.com/PpzWFGhg" },
+    "teacherspet": { "name": "The Teacher's Pet", "url": "https://www.omnycontent.com/d/playlist/2fb3740d-3436-44af-8cc0-a91900716aa5/d60492a5-f0c9-443a-914b-ac2a017fffca/5253efc4-3b47-419a-abd6-ac2b001818f4/podcast.rss" },
+    "icevalley": { "name": "Death in Ice Valley", "url": "https://podcasts.files.bbci.co.uk/p060ms2h.rss" },
+    "casefile": { "name": "Casefile", "url": "https://feeds.acast.com/public/shows/679acff465f74095106abfaa" }
+  },
+  "playlist": [
+    { "source": "bearbrook", "label": "Bear Brook S1", "season": "1", "exclude": "trailer" },
+    { "source": "serial", "label": "Serial S1", "include": "^Serial S01", "strip": "^Serial S01 - (Ep\\. \\d+: )?" },
+    { "source": "teacherspet", "label": "The Teacher's Pet", "include": "^Episode \\d+|Chris Dawson|Teacher's Appeal", "exclude": "Hedley Thomas' new|podcasting", "strip": "^Episode \\d+ - |^From The Front: " },
+    { "source": "icevalley", "label": "Death in Ice Valley", "exclude": "Coming soon|Preview", "strip": "^\\d+\\. " },
+    { "source": "bearbrook", "label": "Bear Brook S2", "season": "2", "exclude": "trailer" },
+    { "source": "bearbrook", "label": "Bear Brook S3", "season": "3", "exclude": "trailer" }
+  ],
+  "live": [
+    { "source": "casefile", "label": "Casefile", "since": "2026-12-01T00:00:00Z", "exclude": "^Casefile Presents" }
+  ]
+}
