@@ -47,6 +47,24 @@
       "kind": "drip",
       "at": "2026-12-04T10:37:08.566Z",
       "title": "Bear Brook S1 · Folge 8 · Update: Ripple Effects"
+    },
+    {
+      "key": "bearbrook:4f59d89c-1fe1-11e9-8109-575eb66e3291",
+      "kind": "drip",
+      "at": "2026-12-05T11:44:45.310Z",
+      "title": "Bear Brook S1 · Folge 9 · Update 2: Eric Rasmussen"
+    },
+    {
+      "key": "bearbrook:5bc55e20-87b6-11e9-8d7e-a7866ebb39cc",
+      "kind": "drip",
+      "at": "2026-12-05T11:45:45.310Z",
+      "title": "Bear Brook S1 · Folge 10 · The In-Between"
+    },
+    {
+      "key": "casefile:6b13d42c067110e2f5d503b8",
+      "kind": "live",
+      "at": "2026-12-05T09:11:55.000Z",
+      "title": "Casefile · Case 359: Helen Bailey"
     }
   ]
 }
