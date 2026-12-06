@@ -65,6 +65,18 @@
       "kind": "live",
       "at": "2026-12-05T09:11:55.000Z",
       "title": "Casefile · Case 359: Helen Bailey"
+    },
+    {
+      "key": "bearbrook:be708a11-a40d-48fc-a706-e8b98bc15fc1",
+      "kind": "drip",
+      "at": "2026-12-06T11:42:01.545Z",
+      "title": "Bear Brook S1 · Folge 11 · Update: The Middle Child"
+    },
+    {
+      "key": "serial:2 at http://serialpodcast.org",
+      "kind": "drip",
+      "at": "2026-12-06T11:43:01.545Z",
+      "title": "Serial S1 · Folge 1 · The Alibi"
     }
   ]
 }
