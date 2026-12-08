@@ -89,6 +89,18 @@
       "kind": "drip",
       "at": "2026-12-07T13:04:56.630Z",
       "title": "Serial S1 · Folge 3 · Leakin Park"
+    },
+    {
+      "key": "serial:28 at http://serialpodcast.org",
+      "kind": "drip",
+      "at": "2026-12-08T04:13:46.310Z",
+      "title": "Serial S1 · Folge 4 · Inconsistencies"
+    },
+    {
+      "key": "serial:31 at http://serialpodcast.org",
+      "kind": "drip",
+      "at": "2026-12-08T04:14:46.310Z",
+      "title": "Serial S1 · Folge 5 · Route Talk"
     }
   ]
 }
