@@ -101,6 +101,18 @@
       "kind": "drip",
       "at": "2026-12-08T04:14:46.310Z",
       "title": "Serial S1 · Folge 5 · Route Talk"
+    },
+    {
+      "key": "serial:34 at http://serialpodcast.org",
+      "kind": "drip",
+      "at": "2026-12-09T03:38:56.530Z",
+      "title": "Serial S1 · Folge 6 · The Case Against Adnan Syed"
+    },
+    {
+      "key": "serial:42 at http://serialpodcast.org",
+      "kind": "drip",
+      "at": "2026-12-09T03:39:56.530Z",
+      "title": "Serial S1 · Folge 7 · The Opposite of the Prosecution"
     }
   ]
 }
