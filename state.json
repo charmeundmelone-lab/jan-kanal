@@ -113,6 +113,18 @@
       "kind": "drip",
       "at": "2026-12-09T03:39:56.530Z",
       "title": "Serial S1 · Folge 7 · The Opposite of the Prosecution"
+    },
+    {
+      "key": "serial:45 at http://serialpodcast.org",
+      "kind": "drip",
+      "at": "2026-12-10T09:23:24.133Z",
+      "title": "Serial S1 · Folge 8 · The Deal With Jay"
+    },
+    {
+      "key": "serial:49 at http://serialpodcast.org",
+      "kind": "drip",
+      "at": "2026-12-10T09:24:24.133Z",
+      "title": "Serial S1 · Folge 9 · To Be Suspected"
     }
   ]
 }
