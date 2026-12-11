@@ -125,6 +125,18 @@
       "kind": "drip",
       "at": "2026-12-10T09:24:24.133Z",
       "title": "Serial S1 · Folge 9 · To Be Suspected"
+    },
+    {
+      "key": "serial:54 at http://serialpodcast.org",
+      "kind": "drip",
+      "at": "2026-12-11T05:45:14.637Z",
+      "title": "Serial S1 · Folge 10 · The Best Defense is a Good Defense"
+    },
+    {
+      "key": "serial:56 at http://serialpodcast.org",
+      "kind": "drip",
+      "at": "2026-12-11T05:46:14.637Z",
+      "title": "Serial S1 · Folge 11 · Rumors"
     }
   ]
 }
