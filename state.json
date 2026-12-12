@@ -137,6 +137,24 @@
       "kind": "drip",
       "at": "2026-12-11T05:46:14.637Z",
       "title": "Serial S1 · Folge 11 · Rumors"
+    },
+    {
+      "key": "serial:57 at http://serialpodcast.org",
+      "kind": "drip",
+      "at": "2026-12-12T14:39:10.480Z",
+      "title": "Serial S1 · Folge 12 · What We Know"
+    },
+    {
+      "key": "serial:157 at http://serialpodcast.org",
+      "kind": "drip",
+      "at": "2026-12-12T14:40:10.480Z",
+      "title": "Serial S1 · Folge 13 · Update 1: Day 01, Adnan Syed's Hearing"
+    },
+    {
+      "key": "casefile:6b1d06227ad69da94c894a17",
+      "kind": "live",
+      "at": "2026-12-12T08:38:25.000Z",
+      "title": "Casefile · Case 360: Lieth Von Stein"
     }
   ]
 }
