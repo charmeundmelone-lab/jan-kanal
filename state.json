@@ -155,6 +155,18 @@
       "kind": "live",
       "at": "2026-12-12T08:38:25.000Z",
       "title": "Casefile · Case 360: Lieth Von Stein"
+    },
+    {
+      "key": "serial:159 at http://serialpodcast.org",
+      "kind": "drip",
+      "at": "2026-12-13T05:54:58.951Z",
+      "title": "Serial S1 · Folge 14 · Update 2: Day 02, Adnan Syed's Hearing"
+    },
+    {
+      "key": "serial:160 at http://serialpodcast.org",
+      "kind": "drip",
+      "at": "2026-12-13T05:55:58.951Z",
+      "title": "Serial S1 · Folge 15 · Update 3: Day 03, Adnan Syed's Hearing"
     }
   ]
 }
