@@ -167,6 +167,18 @@
       "kind": "drip",
       "at": "2026-12-13T05:55:58.951Z",
       "title": "Serial S1 · Folge 15 · Update 3: Day 03, Adnan Syed's Hearing"
+    },
+    {
+      "key": "serial:92eade1d-ddf2-45f0-bd66-b6ab42b40334",
+      "kind": "drip",
+      "at": "2026-12-14T13:50:23.552Z",
+      "title": "Serial S1 · Folge 16 · Adnan Is Out"
+    },
+    {
+      "key": "teacherspet:fd1de2ee-51ff-45e5-af6a-c766177dfc92",
+      "kind": "drip",
+      "at": "2026-12-14T13:51:23.552Z",
+      "title": "The Teacher's Pet · Folge 1 · Bayview"
     }
   ]
 }
