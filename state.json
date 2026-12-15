@@ -179,6 +179,18 @@
       "kind": "drip",
       "at": "2026-12-14T13:51:23.552Z",
       "title": "The Teacher's Pet · Folge 1 · Bayview"
+    },
+    {
+      "key": "teacherspet:82cd66a9-b790-4ab2-9eb5-53ff01a7418c",
+      "kind": "drip",
+      "at": "2026-12-15T11:57:05.667Z",
+      "title": "The Teacher's Pet · Folge 2 · Cromer High"
+    },
+    {
+      "key": "teacherspet:a7d49110-fb9e-407c-8705-d1d75c08b7a0",
+      "kind": "drip",
+      "at": "2026-12-15T11:58:05.667Z",
+      "title": "The Teacher's Pet · Folge 3 · Bruised"
     }
   ]
 }
