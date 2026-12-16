@@ -191,6 +191,18 @@
       "kind": "drip",
       "at": "2026-12-15T11:58:05.667Z",
       "title": "The Teacher's Pet · Folge 3 · Bruised"
+    },
+    {
+      "key": "teacherspet:c77a739c-ddd8-4957-8760-923b3d4ab7e1",
+      "kind": "drip",
+      "at": "2026-12-16T05:51:46.560Z",
+      "title": "The Teacher's Pet · Folge 4 · Soft Soil"
+    },
+    {
+      "key": "teacherspet:d446ea4d-4b00-4602-9b51-0455f9aa950d",
+      "kind": "drip",
+      "at": "2026-12-16T05:52:46.560Z",
+      "title": "The Teacher's Pet · Folge 5 · A Lovely Drink"
     }
   ]
 }
