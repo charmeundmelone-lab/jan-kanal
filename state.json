@@ -203,6 +203,18 @@
       "kind": "drip",
       "at": "2026-12-16T05:52:46.560Z",
       "title": "The Teacher's Pet · Folge 5 · A Lovely Drink"
+    },
+    {
+      "key": "teacherspet:cc4a2b12-5e91-4845-8826-255921dc6caa",
+      "kind": "drip",
+      "at": "2026-12-17T05:38:18.990Z",
+      "title": "The Teacher's Pet · Folge 6 · Gone"
+    },
+    {
+      "key": "teacherspet:3c3146b3-324c-4068-aa55-4ccd57d0355d",
+      "kind": "drip",
+      "at": "2026-12-17T05:39:18.990Z",
+      "title": "The Teacher's Pet · Folge 7 · The Rings"
     }
   ]
 }
