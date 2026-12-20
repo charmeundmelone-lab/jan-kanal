@@ -245,6 +245,18 @@
       "kind": "live",
       "at": "2026-12-19T09:06:40.000Z",
       "title": "Casefile · Case 361: Gisèle Pelicot"
+    },
+    {
+      "key": "teacherspet:443c29b9-c1f3-4fd7-957d-cccf230eb8c9",
+      "kind": "drip",
+      "at": "2026-12-20T04:44:14.711Z",
+      "title": "The Teacher's Pet · Folge 12 · Momentum"
+    },
+    {
+      "key": "teacherspet:8c3a326b-ee87-4d2e-9d85-2bfa44c56d09",
+      "kind": "drip",
+      "at": "2026-12-20T04:45:14.711Z",
+      "title": "The Teacher's Pet · Folge 13 · The System"
     }
   ]
 }
