@@ -257,6 +257,18 @@
       "kind": "drip",
       "at": "2026-12-20T04:45:14.711Z",
       "title": "The Teacher's Pet · Folge 13 · The System"
+    },
+    {
+      "key": "teacherspet:7731ae05-7197-4bc6-b16a-4154e4461903",
+      "kind": "drip",
+      "at": "2026-12-21T05:14:56.652Z",
+      "title": "The Teacher's Pet · Folge 14 · Decision Time"
+    },
+    {
+      "key": "teacherspet:e69198c5-d82e-4a21-a6fd-1223d6782a7a",
+      "kind": "drip",
+      "at": "2026-12-21T05:15:56.652Z",
+      "title": "The Teacher's Pet · Folge 15 · Digging"
     }
   ]
 }
