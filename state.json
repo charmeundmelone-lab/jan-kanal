@@ -299,6 +299,18 @@
       "kind": "drip",
       "at": "2026-12-23T05:48:52.287Z",
       "title": "The Teacher's Pet · Folge 19 · Chris Dawson is staying in jail"
+    },
+    {
+      "key": "icevalley:urn:bbc:podcast:p0646dbd",
+      "kind": "drip",
+      "at": "2026-12-24T10:04:50.988Z",
+      "title": "Death in Ice Valley · Folge 1 · The Isdal Woman"
+    },
+    {
+      "key": "icevalley:urn:bbc:podcast:p064y75b",
+      "kind": "drip",
+      "at": "2026-12-24T10:05:50.988Z",
+      "title": "Death in Ice Valley · Folge 2 · A Case of Clues"
     }
   ]
 }
