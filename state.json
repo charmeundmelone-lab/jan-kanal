@@ -311,6 +311,18 @@
       "kind": "drip",
       "at": "2026-12-24T10:05:50.988Z",
       "title": "Death in Ice Valley · Folge 2 · A Case of Clues"
+    },
+    {
+      "key": "icevalley:urn:bbc:podcast:p065k61k",
+      "kind": "drip",
+      "at": "2026-12-25T10:12:21.948Z",
+      "title": "Death in Ice Valley · Folge 3 · The Remote Archive"
+    },
+    {
+      "key": "icevalley:urn:bbc:podcast:p0668qg4",
+      "kind": "drip",
+      "at": "2026-12-25T10:13:21.948Z",
+      "title": "Death in Ice Valley · Folge 4 · Telltale Tooth"
     }
   ]
 }
