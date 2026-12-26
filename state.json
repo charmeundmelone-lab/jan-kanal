@@ -323,6 +323,18 @@
       "kind": "drip",
       "at": "2026-12-25T10:13:21.948Z",
       "title": "Death in Ice Valley · Folge 4 · Telltale Tooth"
+    },
+    {
+      "key": "icevalley:urn:bbc:podcast:p066xf2f",
+      "kind": "drip",
+      "at": "2026-12-26T09:42:17.539Z",
+      "title": "Death in Ice Valley · Folge 5 · The Penguin"
+    },
+    {
+      "key": "icevalley:urn:bbc:podcast:p067l572",
+      "kind": "drip",
+      "at": "2026-12-26T09:43:17.539Z",
+      "title": "Death in Ice Valley · Folge 6 · Spycatcher"
     }
   ]
 }
