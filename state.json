@@ -335,6 +335,18 @@
       "kind": "drip",
       "at": "2026-12-26T09:43:17.539Z",
       "title": "Death in Ice Valley · Folge 6 · Spycatcher"
+    },
+    {
+      "key": "icevalley:urn:bbc:podcast:p068d6w0",
+      "kind": "drip",
+      "at": "2026-12-27T05:28:28.516Z",
+      "title": "Death in Ice Valley · Folge 7 · Mystery Men"
+    },
+    {
+      "key": "icevalley:urn:bbc:podcast:p068w4jc",
+      "kind": "drip",
+      "at": "2026-12-27T05:29:28.516Z",
+      "title": "Death in Ice Valley · Folge 8 · Case Closed"
     }
   ]
 }
