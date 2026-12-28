@@ -347,6 +347,18 @@
       "kind": "drip",
       "at": "2026-12-27T05:29:28.516Z",
       "title": "Death in Ice Valley · Folge 8 · Case Closed"
+    },
+    {
+      "key": "icevalley:urn:bbc:podcast:p069nvqv",
+      "kind": "drip",
+      "at": "2026-12-28T11:09:36.394Z",
+      "title": "Death in Ice Valley · Folge 9 · The Isdal Girl"
+    },
+    {
+      "key": "icevalley:urn:bbc:podcast:p06bcm9x",
+      "kind": "drip",
+      "at": "2026-12-28T11:10:36.394Z",
+      "title": "Death in Ice Valley · Folge 10 · Underground"
     }
   ]
 }
