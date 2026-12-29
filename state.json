@@ -359,6 +359,18 @@
       "kind": "drip",
       "at": "2026-12-28T11:10:36.394Z",
       "title": "Death in Ice Valley · Folge 10 · Underground"
+    },
+    {
+      "key": "icevalley:urn:bbc:podcast:p07f05nh",
+      "kind": "drip",
+      "at": "2026-12-29T06:55:01.776Z",
+      "title": "Death in Ice Valley · Folge 11 · Turning Detective - Live"
+    },
+    {
+      "key": "icevalley:urn:bbc:podcast:p09kllps",
+      "kind": "drip",
+      "at": "2026-12-29T06:56:01.776Z",
+      "title": "Death in Ice Valley · Folge 12 · Anna and Angelina"
     }
   ]
 }
