@@ -383,6 +383,18 @@
       "kind": "drip",
       "at": "2026-12-30T05:59:28.658Z",
       "title": "Bear Brook S2 · Folge 2 · The Pursuit"
+    },
+    {
+      "key": "bearbrook:f85ac4f4-f852-410c-992f-cb65e8f9d2bb",
+      "kind": "drip",
+      "at": "2026-12-31T05:59:42.881Z",
+      "title": "Bear Brook S2 · Folge 3 · The Breaking Point"
+    },
+    {
+      "key": "bearbrook:490d7c06-2633-4d80-a3d9-85685a17716e",
+      "kind": "drip",
+      "at": "2026-12-31T06:00:42.881Z",
+      "title": "Bear Brook S2 · Folge 4 · 'Promises Have Been Made'"
     }
   ]
 }
