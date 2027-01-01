@@ -395,6 +395,18 @@
       "kind": "drip",
       "at": "2026-12-31T06:00:42.881Z",
       "title": "Bear Brook S2 · Folge 4 · 'Promises Have Been Made'"
+    },
+    {
+      "key": "bearbrook:b55232d7-440c-4c95-9328-e5fcbeeec997",
+      "kind": "drip",
+      "at": "2027-01-01T06:31:20.064Z",
+      "title": "Bear Brook S2 · Folge 5 · Trial in a Trial"
+    },
+    {
+      "key": "bearbrook:7c8e6da2-655c-4e38-be99-0a25d99ebbb8",
+      "kind": "drip",
+      "at": "2027-01-01T06:32:20.064Z",
+      "title": "Bear Brook S2 · Folge 6 · 'Don't Roll the Dice'"
     }
   ]
 }
