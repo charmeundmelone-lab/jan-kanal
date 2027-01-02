@@ -407,6 +407,18 @@
       "kind": "drip",
       "at": "2027-01-01T06:32:20.064Z",
       "title": "Bear Brook S2 · Folge 6 · 'Don't Roll the Dice'"
+    },
+    {
+      "key": "bearbrook:364116dd-fe84-4dc2-9cec-e83780f489ae",
+      "kind": "drip",
+      "at": "2027-01-02T05:51:23.254Z",
+      "title": "Bear Brook S2 · Folge 7 · This Side of the Line"
+    },
+    {
+      "key": "bearbrook:9a7e7a81-0253-4889-ba85-85c6d8a8dc83",
+      "kind": "drip",
+      "at": "2027-01-02T05:52:23.254Z",
+      "title": "Bear Brook S2 · Folge 8 · The Box"
     }
   ]
 }
